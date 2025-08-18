@@ -31,7 +31,7 @@ class AppTheme {
     colorSchemeSeed: colorList[ selectedColor ],
     appBarTheme: AppBarTheme(
       centerTitle: false,
-    )
+    ),
   );
 
 }
